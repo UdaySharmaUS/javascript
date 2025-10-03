@@ -123,3 +123,29 @@ array2.shift() // remove the first element and the returns it
 array2.unshift("new") // add the new value at the start
 
 console.log(array2.indexOf("o"))
+
+console.log(array2.lastIndexOf("l"))
+
+console.log(array2.includes("l")) // boolean to give wheter the string contains l or not
+
+
+// concatenation of array 2 into the arr3
+const arr3 = arr.concat(array2)
+console.log(arr3)
+
+// we can even use join 
+const str = arr.join("|")
+console.log(str)
+
+
+// slice method
+
+const arr4 = arr.slice(1,3) // 3 not included, only index 1,2
+console.log(arr4)
+
+
+// splice -> t remove  splice(index, no-of-elements to remove)
+
+const arr5 = arr.splice(1,1)
+console.log(arr5)
+console.log(arr)
